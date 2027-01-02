@@ -1,0 +1,289 @@
+ # Q1.WAP to print sequence of numbber from 1- using for loop
+for i in range(1,6):
+    print(i,end=' '"\n")
+print()
+number = range(1,6)
+for num in number:
+    print(num)    
+print()
+
+# Q2.WAP to print sequence of number from 5-1
+number = range(5,0,-1)
+for num in number:
+    print(num)    
+print()
+
+for i in range(5,0,-1):
+    print(i)
+print()
+
+# Q3.WAP to print even number 1-10
+for i in range(2,11,2):
+    print(i)
+print()
+
+for i in range(1,11):
+    if i % 2 == 0:
+        print(i)
+print()
+
+# Q4.WAP to print number divisible by 3&5 from 1-100
+for i in range(1,101):
+    if i %3 ==0 and i % 5 ==0:
+        print(i)
+print()
+
+# Q5.WAP to printsum  of 3 and 5 divisor
+sum=0
+for i in range(1,101):
+    if i % 3 == 0 and i% 5==0:
+        sum =sum+i
+print(sum)
+print()
+
+# Q6. how many digit are of 3 and 5 divisor from 1-100
+count = 0
+for i in range(1,101):
+    if i %3==0 and i %5==0:
+        count= count+1
+print(count)
+print()
+
+# Q7.WAP numbers which are divisible by 3&9 andlast digit should be even
+for i in range(1,101):
+    if i %3==0 and i%9==0:
+        digit = i%10
+        if digit %2==0:
+            print(i)
+# ======= OR ========
+numbers= range(1,101)
+for num in numbers:
+    if num %3 ==0 and num %9==0:
+        
+        digit = num %10
+        if digit%2==0:
+            print(num)
+
+# Q8.WAP to print sum of even numbers from 1-10
+sum = 0
+for i in range(1,101):
+    if i %2 ==0:
+        sum = sum+i
+print(i)        
+
+# Q9.WAP to print multiplication table of given number
+num =7
+for i in range(1,11):
+    print(f'{num} X {i} = {num*i}') 
+
+# Q10. find the factorial of given number
+num = 5
+fact=1
+for i in range(1,num+1):
+    fact =fact*i
+print(fact)    
+
+# Q11. WAP to print digit from given number
+num = 98765
+for i in str(num):
+    print(i) 
+
+# Q12. Calcularte the number of digit prasent in given number
+num = 98765
+count = 0
+for i in str(num):
+    count=count+1
+print(count)    
+
+# Q13. WAP to print digit is gtreater then 5
+num = 98325
+for i in str(num):
+    if int(i) > 5:
+        print(int(i)) 
+
+# Q14.WAP to find sum of all digits from list
+num = 98765
+sum = 0
+for i in str(num):
+    sum = sum + int(i)
+print(sum)    
+
+# Q15.Wap to revese the number using for loop
+num = 121
+rev = 0
+for i in range(len(str(num))):
+    digit = num % 10
+    rev = rev *10+ digit
+    num= num // 10    
+print(rev) 
+
+# Q16. WAP to check the given number is palindrome or not
+num = 121
+temp = num
+rev = 0
+for i in range(len(str(num))):
+    digit = num% 10
+    rev = rev*10+digit
+    num = num//10
+if rev == temp:
+    print(f'{temp} is a palindtome')
+else:
+    print(f'{temp} is not palindrome')        
+
+# Q17. WAP to check the given number is armstrong number or not
+num = 153
+temp = num
+totol = 0
+length = len(str(num))
+
+for i in range(length):
+    digit = num%10
+    totol = totol + digit**length
+    num= num //10
+if temp == totol:
+    print(f"{temp} is a armstrong number")    
+else:
+    print(f'{temp} is not armstrong number')    
+
+# Q18. WAP to check  the given number is prime number or not
+num = 7
+count = 0
+for i in range(1,num+1):
+    if num %i ==0:
+        count = count+1
+if count ==2:
+    print(f"{num} is prime number")
+else:
+    print(f"{num} is not prime")    
+
+# Q19. WAP to prime number from 1-50
+for num in range(1,51):
+    count = 0
+    for i in range (1,num+1):
+        if num %i ==0:
+            count =count+1
+    if count ==2:
+        print(num,end=" ")         
+
+# Q20.WAP to check the given number is perfect number or not
+num = 6
+total = 0
+for i in range(1,num):
+    if num %i==0:
+        total = total+i
+if num == total:
+    print(f"{num} is a perfect number")        
+else:
+    print(f"{num} is not Perfect number")    
+
+# Q21. WAP tocheck the given number is stron number or not
+num = 145
+temp = num
+total = 0
+for i in range(len(str(num))):
+    digit = num % 10
+    fact = 1
+    for j in range(1,digit+1):
+        fact = fact*j
+    total = total+fact
+    num = num//10
+if total == temp:
+    print(f'{temp} is a strong number') 
+else:
+    print(f'{temp} is not perfect number')               
+
+# Q22.WAP to check the given number is neon number or not
+num = 9
+sq = num*num
+total = 0
+for i in range(len(str(sq))):
+    digit = sq % 10
+    total = total+digit
+    sq = sq //10
+if num == total:
+    print(f'{num} is a neon number')
+else:
+    print(f'{num} is not neon number')        
+
+# Q23. WAP to check the given number is happy number or not
+num = 19
+temp = num
+while num !=1 and num != 4:
+    total = 0
+    for i in range(len(str(num))):
+        digit = num % 10
+        total= total+digit*digit
+        num = num //10
+    num = total
+if total == 1:
+    print(f'{temp} is a happy number')
+else:
+    print(f'{temp} is not an happy number')   
+
+# Q24. WAP to check the given number is spy  or not
+num = 1124
+temp = num
+product = 1
+sum = 0
+for i in range(len(str(num))):
+    digit = num % 10
+    product= product* digit
+    sum = sum + digit
+    num = num // 10
+if product == sum:
+    print(f'{temp} is a spy number')
+else:
+    print(f'{temp} is not spy number')        
+
+# Q25. WAP to check given number is magic number or not
+num = 1729
+temp = num 
+while num >9:
+    total = 0
+    for i in range(len(str(num))):
+        digit = num %10
+        total = total+ digit
+        num = num//10
+    num= total
+if num == 1:
+    print(f'{temp} is a magic number')
+else:
+    print(f'{temp} is not an magic number')            
+
+# Q26.WAP to print highest digit in given number
+num = 58927
+temp = num
+highest = 0
+for i in range(len(str(num))):
+    digit = num % 10
+    if digit > highest:
+        highest = digit
+    num = num //10
+print(highest)        
+
+# Q27. WAP to print Second highest digit in  given number
+num = 58927
+temp = num
+highest = 0
+s_highest = 0
+for i in range(len(str(num))):
+    digit = num % 10
+    if digit > highest:
+        s_highest = highest
+        highest = digit
+    elif digit > s_highest and digit != highest:
+        s_highest = digit    
+    num = num //10
+print(s_highest)  
+
+# Q28. WAP to print duplicate number from given number
+num = 59858
+seen = ' '
+for digit in str(num):
+    count = 0
+    for i in str(num):
+        if digit ==i:
+            count = count +1
+    if count !=1 and digit not in seen:
+        print("Duplicate digit :",digit)
+        seen = seen+digit        
